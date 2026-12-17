@@ -1,0 +1,5 @@
+name: "mhamhoed_galeri_video"
+title: "MhaMhoed Galeri Video (/galerivideo)"
+description: "Skill video gabungan Fajar Mahmudin (@mhamhoed): stickman coretan kertas + pop-up wayang kertas + 28 gaya teks/karakter Galeri-Gaya yang bisa dipilih sebagai gaya teks layar/hook untuk video stickman/pop-up, atau video teks berdiri sendiri. Narasi Bahasa Indonesia santai, watermark bawaan mhamhoed, caption siap copas. Dipakai saat user bilang /galerivideo, 'bikin video stickman/pop-up gaya <nama gaya>', atau minta video teks gaya komik/karaoke/prisma dan sejenisnya."
+category: "Video"
+include_in_prompt: true
